@@ -1,0 +1,13 @@
+.git
+.git.broken
+.agents
+.codex
+knative-infra
+backend/venv
+frontend/node_modules
+frontend/dist
+__pycache__
+*.pyc
+.env
+*.env
+!.env.example
